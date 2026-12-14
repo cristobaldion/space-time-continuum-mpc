@@ -28,3 +28,5 @@ Open an issue in this repository, or use the contact on https://www.cristobaldio
 ## Licence
 
 Freeware, provided AS IS, without warranty of any kind. See [LICENSE.txt](LICENSE.txt).
+
+"MPC" and "Akai Professional" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.
